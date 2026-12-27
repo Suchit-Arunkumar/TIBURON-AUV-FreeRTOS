@@ -1,3 +1,27 @@
+/*
+ * =============================================================================
+ *  TIBURON AUV - STM32F446RE FIRMWARE
+ *  RTOS   : FreeRTOS, register-level drivers (no HAL)
+ *  Context: CONTEXT.md    Evidence: docs/evidence/
+ * =============================================================================
+ *
+ *  BUG LOG - issues I actually hit (newest first)
+ *  -----------------------------------------------------------------------
+ *  Copy this template. Fill it the same day.
+ *
+ *  [BUG-001] <short title>
+ *    Date     :
+ *    Area     : (driver / RTOS / control / protocol / sensor / hardware)
+ *    Symptom  : what I saw
+ *    Tool     : SWD / logic analyzer / HIL / console
+ *    Cause    : why it happened
+ *    Fix      : what I changed (file, function)
+ *    Proof    : docs/evidence/...
+ *    Lesson   : one line
+ *
+ * =============================================================================
+ */
+
 #include <stdio.h>
 #include <string.h>
 
